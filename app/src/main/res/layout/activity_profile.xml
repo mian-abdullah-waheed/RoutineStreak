@@ -1,0 +1,23 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="@color/navy" android:fillViewport="true">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:padding="24dp">
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="ROUTINE STREAK" android:textColor="@color/green" android:textStyle="bold" android:textSize="13sp"/>
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="Build a routine that lasts." android:textColor="@color/white" android:textSize="28sp" android:textStyle="bold" android:layout_marginTop="12dp"/>
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="A few details to make your daily dashboard yours." android:textColor="@color/muted" android:textSize="14sp" android:layout_marginTop="8dp" android:layout_marginBottom="22dp"/>
+        <EditText android:id="@+id/nameInput" style="@style/FormField" android:hint="Full name *" android:inputType="textPersonName"/>
+        <EditText android:id="@+id/heightInput" style="@style/FormField" android:hint="Height in cm (optional)" android:inputType="numberDecimal"/>
+        <EditText android:id="@+id/weightInput" style="@style/FormField" android:hint="Weight in kg (optional)" android:inputType="numberDecimal"/>
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Gender (optional)" android:textColor="@color/muted" android:layout_marginTop="12dp"/>
+        <Spinner android:id="@+id/genderSpinner" android:layout_width="match_parent" android:layout_height="52dp" android:backgroundTint="@color/green"/>
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Your main purpose" android:textColor="@color/muted" android:layout_marginTop="16dp"/>
+        <Spinner android:id="@+id/purposeSpinner" android:layout_width="match_parent" android:layout_height="52dp" android:backgroundTint="@color/green"/>
+        <EditText android:id="@+id/routineInput" style="@style/FormField" android:hint="Routine name (e.g. Morning workout)" android:inputType="textCapSentences"/>
+        <Button android:id="@+id/saveProfileButton" android:layout_width="match_parent" android:layout_height="54dp" android:text="Save and continue" android:textColor="@color/navy" android:textStyle="bold" android:background="@drawable/bg_button" android:layout_marginTop="20dp"/>
+        <TextView android:id="@+id/skipOptional" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="You can leave height, weight and gender blank." android:textColor="@color/muted" android:gravity="center" android:padding="12dp"/>
+    </LinearLayout>
+</ScrollView>

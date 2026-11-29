@@ -1,0 +1,12 @@
+<resources>
+    <color name="navy">#101A2B</color>
+    <color name="navy_light">#1B2940</color>
+    <color name="green">#48D597</color>
+    <color name="green_dark">#1B9B69</color>
+    <color name="white">#FFFFFF</color>
+    <color name="muted">#AAB6C8</color>
+    <color name="surface">#202E43</color>
+    <color name="surface2">#293950</color>
+    <color name="danger">#FF7777</color>
+    <color name="black">#101828</color>
+</resources>
