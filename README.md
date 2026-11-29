@@ -1,7 +1,7 @@
 # Routine Streak
 Application that helps users build discipline, follow daily routines, and track their progress.
 # Main Features
-•	Exercise Timers: Provide timers for basic exercises.
-•	Streak Counter: Track consecutive successful days.
-•	Failure Tracking: Reset the streak and show a motivational quote.
-•	Daily Reminders: Send notifications.
+•	Exercise Timers
+•	Streak Counter
+•	Failure Tracking
+•	Daily Reminders
